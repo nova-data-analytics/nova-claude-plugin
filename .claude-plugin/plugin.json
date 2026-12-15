@@ -22,5 +22,8 @@
   ],
   "repository": "https://github.com/nova-data-analytics/nova-claude-plugin",
   "icon": ".claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://novadata.io/privacy-policy"
+  "privacyPolicyUrl": "https://novadata.io/privacy-policy",
+  "supportUrl": "https://novadata.io/contact",
+  "documentationUrl": "https://novadata.io/amazon-ai-agents/connect-claude",
+  "termsOfServiceUrl": "https://novadata.io/terms-and-conditions"
 }
