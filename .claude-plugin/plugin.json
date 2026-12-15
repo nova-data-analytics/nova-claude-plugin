@@ -21,6 +21,6 @@
     "ecommerce"
   ],
   "repository": "https://github.com/nova-data-analytics/nova-claude-plugin",
-  "icon": "icon.png",
+  "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://novadata.io/privacy-policy"
 }
