@@ -1,0 +1,24 @@
+{
+  "name": "nova-analytics",
+  "displayName": "Nova for Amazon",
+  "version": "1.0.0",
+  "description": "Run your Amazon business from Claude: profit after every fee, ads down to the search term, stock, listings and Vendor Central, from your own Seller Central and Vendor Central data through the Nova connector.",
+  "author": {
+    "name": "Nova Data Analytics",
+    "email": "contact@novadata.io",
+    "url": "https://novadata.io"
+  },
+  "homepage": "https://novadata.io/amazon-ai-agents/connect-claude",
+  "license": "MIT",
+  "keywords": [
+    "amazon",
+    "seller central",
+    "vendor central",
+    "fba",
+    "amazon ads",
+    "ppc",
+    "profit",
+    "ecommerce"
+  ],
+  "repository": "https://github.com/nova-data-analytics/nova-claude-plugin"
+}
