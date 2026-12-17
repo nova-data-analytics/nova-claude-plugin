@@ -11,7 +11,7 @@ Run your Amazon business from Claude. Nova for Amazon connects Claude to your ow
    - "Which products will run out of stock in the next 30 days?"
    - "Rewrite the title and bullets of my best seller from what shoppers search for."
 
-The skills cover a profit review, an ads review, a stock check and listing optimisation. Each figure comes from Nova's tools; Claude does not estimate numbers.
+The skills cover a profit review, an ads review, a stock check, listing optimisation and repricing. Each figure comes from Nova's tools; Claude does not estimate numbers.
 
 ## What it reads and changes
 
