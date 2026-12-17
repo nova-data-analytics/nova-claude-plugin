@@ -23,7 +23,7 @@ Nova gives you the user's own Amazon Seller Central (3P) and Vendor Central (1P)
 - Organic search demand: `query_sqp` (Search Query Performance, Seller Central only).
 - Stock: `query_inventory`, `query_inbound_shipments`.
 - Listings: `query_listing_health`, `query_bsr`, `query_reviews`, `get_listing_content`.
-- Vendor Central: `query_vendor_purchase_orders`, `query_vendor_inventory`, `query_vendor_invoices`, `query_vendor_remittances`, `query_vendor_deals`.
+- Vendor Central, listed only when a Vendor Central account is connected: `query_vendor_purchase_orders`, `query_vendor_inventory`, `query_vendor_invoices`, `query_vendor_remittances`, `query_vendor_deals`.
 
 ## Rules
 
