@@ -1,0 +1,22 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "nova-analytics",
+  "displayName": "Nova for Amazon",
+  "version": "1.1.0",
+  "description": "Your Amazon Seller Central, Vendor Central and Ads data in Antigravity: profit after every fee, wasted ad spend, stock risk and listing fixes.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Which of my Amazon products lost money last month, and why?",
+    "Where am I wasting Amazon ad spend this week?",
+    "Which products will run out of stock in the next 30 days?"
+  ],
+  "author": {
+    "name": "Nova Data Analytics",
+    "email": "contact@novadata.io",
+    "url": "https://novadata.io"
+  },
+  "homepage": "https://novadata.io/amazon-mcp-server",
+  "repository": "https://github.com/nova-data-analytics/nova-claude-plugin",
+  "license": "MIT",
+  "keywords": ["amazon", "seller central", "vendor central", "fba", "amazon ads", "ppc", "profit", "ecommerce"]
+}

@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "nova": {
+      "url": "https://mcp.novadata.io/api/mcp"
+    }
+  }
+}
